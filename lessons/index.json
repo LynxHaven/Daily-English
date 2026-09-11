@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-09-11T08:50:00.000Z",
+  "timezone": "Asia/Shanghai",
+  "lessons": [
+    {
+      "day": 1,
+      "date": "2026-09-10",
+      "level": "B1",
+      "type": "TED-style Talk",
+      "title": "The Hidden Power of Small Improvements",
+      "intro": "A practical talk about why small changes are often more powerful than dramatic plans, and how tiny improvements can reshape work, learning, health, and confidence over time.",
+      "path": "lessons/day-001.json",
+      "wordCount": 960
+    },
+    {
+      "day": 2,
+      "date": "2026-09-11",
+      "level": "B1",
+      "type": "Article",
+      "title": "Why Your Brain Remembers Stories Better Than Lists",
+      "intro": "An accessible article about why stories are easier to remember than isolated facts, and how you can use that idea to improve language learning.",
+      "path": "lessons/day-002.json",
+      "wordCount": 843
+    }
+  ]
+}

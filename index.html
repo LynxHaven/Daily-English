@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="color-scheme" content="light" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Daily English" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Daily English · 6 Min · Check-in · Timeline · Right-click Lookup</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">DAILY ENGLISH</p>
+        <h1>6-Min Listening</h1>
+      </div>
+      <button id="installBtn" class="ghost compact" hidden>安装 App</button>
+    </header>
+
+    <section class="category-strip" aria-label="内容类型">
+      <button class="category active" data-category="All">All</button>
+      <button class="category" data-category="Article">Article</button>
+      <button class="category" data-category="Talk">Talk</button>
+      <button class="category" data-category="Events">Events</button>
+      <button class="category" data-category="Knowledge">Knowledge</button>
+      <button class="category" data-category="Daily">Daily</button>
+    </section>
+
+    <section class="lesson-nav card" aria-label="课程历史">
+      <button id="prevDayBtn" class="ghost" aria-label="上一天">← 上一天</button>
+      <label class="day-picker">
+        <span>课程历史</span>
+        <select id="lessonSelect" aria-label="选择第几天"></select>
+      </label>
+      <button id="nextDayBtn" class="ghost" aria-label="下一天">下一天 →</button>
+    </section>
+
+    <main>
+      <section id="checkinCard" class="card checkin-card" aria-label="学习打卡">
+        <div class="checkin-head">
+          <div>
+            <p class="eyebrow">LEARNING CHECK-IN</p>
+            <h3>学习打卡</h3>
+            <p id="checkinDateLabel" class="muted small"></p>
+          </div>
+          <button id="showCheckinHistory" class="ghost compact">查看记录</button>
+        </div>
+
+        <div class="checkin-stats">
+          <div class="checkin-stat"><strong id="streakCount">0</strong><span>连续天数</span></div>
+          <div class="checkin-stat"><strong id="totalCheckinCount">0</strong><span>累计打卡</span></div>
+          <div class="checkin-stat"><strong id="recentCheckinCount">0</strong><span>最近 7 天</span></div>
+        </div>
+
+        <div id="weekStrip" class="week-strip" aria-label="最近七天打卡记录"></div>
+
+        <div class="checkin-action-row">
+          <div>
+            <strong id="checkinHeadline">今天还没有打卡</strong>
+            <p id="checkinStatus" class="muted small">完成今天的学习后，点击右侧按钮。</p>
+          </div>
+          <button id="checkinBtn" class="primary checkin-btn">✓ 今日打卡</button>
+        </div>
+      </section>
+
+      <section class="hero card">
+        <div>
+          <div class="meta-line">
+            <span class="badge" id="lessonBadge"></span>
+            <span class="type-badge" id="lessonType"></span>
+          </div>
+          <h2 id="lessonTitle"></h2>
+          <p class="muted" id="lessonMeta"></p>
+          <p class="lesson-intro" id="lessonIntro"></p>
+        </div>
+
+        <div id="resumeBox" class="resume-box" hidden>
+          <div>
+            <strong>继续上次学习</strong>
+            <div id="resumeText" class="muted small"></div>
+          </div>
+          <div class="resume-actions">
+            <button id="resumeBtn" class="primary">继续</button>
+            <button id="restartBtn" class="ghost">从头</button>
+          </div>
+        </div>
+
+        <div class="player">
+          <button id="playAllBtn" class="primary round" aria-label="播放或暂停">▶</button>
+          <div class="player-body">
+            <div class="progress-wrap" aria-hidden="true"><div id="progressBar"></div></div>
+            <div class="timeline-row" aria-label="播放时间轴">
+              <span id="elapsedTime">00:00</span>
+              <span id="currentRange">当前段 00:00 – 00:00</span>
+              <span id="totalTime">00:00</span>
+            </div>
+            <div class="player-row">
+              <span id="playStatus" aria-live="polite">准备开始</span>
+              <select id="rateSelect" aria-label="语速">
+                <option value="0.75">0.75×</option>
+                <option value="0.9">0.9×</option>
+                <option value="1" selected>1.0×</option>
+                <option value="1.15">1.15×</option>
+                <option value="1.25">1.25×</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card content-note">
+        <strong>内容机制</strong>
+        <span>每日新增约 6 分钟内容，题材轮换：原创演讲、文章、事件介绍、知识科普与日常内容。历史课程永久保留，可随时返回复习。TED 类采用原创 TED-style 内容，不复制演讲原文。</span>
+      </section>
+
+      <nav class="mode-tabs card" aria-label="学习模式">
+        <button class="tab active" data-mode="listen">纯听</button>
+        <button class="tab" data-mode="english">英文</button>
+        <button class="tab" data-mode="bilingual">中英</button>
+        <button class="tab" data-mode="shadow">跟读</button>
+      </nav>
+
+      <section id="listenPanel" class="card panel">
+        <h3>纯听模式</h3>
+        <p class="muted">先完整听一遍，不看字幕。可以无限重复，不限制当天练习时间。</p>
+        <button id="listenAgain" class="secondary">▶ 从头播放</button>
+      </section>
+
+      <section id="transcriptPanel" class="card panel hidden">
+        <div class="section-head reader-head">
+          <div>
+            <h3>逐段文本</h3>
+            <p class="muted">左键点单词查询；电脑右击单词可直接弹出解释；手机长按可选择短语查询。当前播放段落会自动高亮。</p>
+          </div>
+          <div class="reader-tools" aria-label="阅读设置">
+            <button id="fontDown" class="ghost square" aria-label="减小字号">A−</button>
+            <button id="fontUp" class="ghost square" aria-label="增大字号">A＋</button>
+            <label class="switch-row"><input id="autoScroll" type="checkbox" checked /> 自动滚动</label>
+          </div>
+        </div>
+        <button id="selectionLookup" class="selection-lookup" hidden></button>
+        <div id="transcript"></div>
+      </section>
+
+      <section id="shadowPanel" class="card panel hidden">
+        <div class="section-head">
+          <div>
+            <h3>逐段跟读</h3>
+            <p class="muted">听原音 → 录音 → 回放自己 → 再听原音。</p>
+          </div>
+          <label class="switch-row"><input id="autoAdvance" type="checkbox" /> 自动下一段</label>
+        </div>
+        <div id="shadowSentence" class="shadow-sentence"></div>
+        <div class="shadow-actions">
+          <button id="prevSentence" class="ghost">← 上一段</button>
+          <button id="listenSentence" class="secondary">🔊 原音</button>
+          <button id="recordBtn" class="primary">🎙 开始录音</button>
+          <button id="playRecording" class="secondary" disabled>▶ 我的录音</button>
+          <button id="nextSentence" class="ghost">下一段 →</button>
+        </div>
+        <div id="recordStatus" class="muted small" aria-live="polite">首次录音时，手机会请求麦克风权限。</div>
+      </section>
+
+      <section id="dictionaryCard" class="card dictionary-card">
+        <div class="section-head">
+          <div>
+            <h3>单词 / 短语查询</h3>
+            <p class="muted">输入英文，或在英文文本中点击/选中。</p>
+          </div>
+        </div>
+        <div class="lookup-row">
+          <input id="lookupInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="例如：incremental / in the long run" />
+          <button id="lookupBtn" class="primary">查询</button>
+        </div>
+        <div id="lookupResult" class="lookup-result muted">查询结果会显示在这里。</div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <div>
+            <h3>今日重点词汇</h3>
+            <p class="muted">可加入本机生词本。</p>
+          </div>
+          <button id="showVocab" class="ghost">查看生词本</button>
+        </div>
+        <div id="vocabList" class="vocab-grid"></div>
+      </section>
+    </main>
+
+    <footer>Daily English V0.5.0 · Daily online content + 6-min listening + boundary-synced word highlight</footer>
+  </div>
+
+  <dialog id="checkinDialog">
+    <div class="dialog-head"><h3>打卡记录</h3><button id="closeCheckinHistory" class="ghost">关闭</button></div>
+    <div id="checkinHistorySummary" class="checkin-history-summary"></div>
+    <div id="checkinHistoryList"></div>
+  </dialog>
+
+  <dialog id="vocabDialog">
+    <div class="dialog-head"><h3>我的生词本</h3><button id="closeVocab" class="ghost">关闭</button></div>
+    <div id="savedVocab"></div>
+  </dialog>
+
+  <dialog id="lookupDialog" class="bottom-sheet">
+    <div class="dialog-head"><h3>快速查询</h3><button id="closeLookupDialog" class="ghost">关闭</button></div>
+    <div id="mobileLookupResult" class="lookup-result"></div>
+  </dialog>
+
+  <dialog id="installDialog" class="bottom-sheet">
+    <div class="dialog-head"><h3>添加到手机主屏幕</h3><button id="closeInstallDialog" class="ghost">关闭</button></div>
+    <div class="install-help">
+      <p><strong>iPhone / iPad：</strong>用 Safari 打开 → 点击底部“分享” → “添加到主屏幕”。</p>
+      <p><strong>Android：</strong>用 Chrome 打开 → 菜单 → “安装应用”或“添加到主屏幕”。</p>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
