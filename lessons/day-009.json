@@ -1,0 +1,106 @@
+{
+  "day": 9,
+  "date": "2026-12-03",
+  "level": "B1",
+  "type": "Knowledge",
+  "title": "Why Rain Smells Different After a Dry Day",
+  "intro": "An accessible science lesson about the earthy smell after rainfall and how to observe the natural world.",
+  "segments": [
+    {
+      "en": "After several dry days, the first drops of rain hit warm pavement, and a familiar earthy smell rises into the air. The smell often arrives before the rain becomes heavy, making people look up from what they are doing. A moment that feels familiar can become a scientific question: where does that scent actually come from? Listen for the first meaningful detail, and notice why it matters to the situation rather than treating it as a separate fact.",
+      "zh": "连续几天干燥之后，第一滴雨落在温热的人行道上，空气里升起熟悉的泥土气息。这种味道往往在雨变大之前出现，让人从手头事情里抬起头。熟悉的瞬间也能变成科学问题：气味究竟来自哪里？注意第一个有意义的细节，想想它为何与情境有关，而不只是一个孤立事实。"
+    },
+    {
+      "en": "People often call this smell petrichor, a word used for the distinctive scent that follows rain on dry ground. The name may sound unusual, but the experience is ordinary in many places. Different people describe it as earthy, fresh, or dusty, revealing how language tries to capture a complicated sensation. The difficulty becomes clearer when we look at the people involved and recognize that their needs may not be identical.",
+      "zh": "人们常把这种气味称为 petrichor，指雨水落在干燥地面后出现的独特气息。这个名字听起来不常见，但体验在许多地方都很普通。不同的人可能描述它是泥土味、清新或灰尘味，体现语言如何捕捉复杂的感受。看看相关的人，承认他们的需求可能不同，就能更清楚地理解难处。"
+    },
+    {
+      "en": "Plants release oils during dry weather, and certain substances from soil organisms contribute to the smell. One important contributor is geosmin, a compound associated with certain microorganisms in soil. You do not need to remember every chemical detail to understand that rain can release scents already present in the environment. This detail helps the scene feel real. It also gives you a concrete image to remember when you review the lesson.",
+      "zh": "植物在干燥天气会释放油性物质，土壤生物产生的某些物质也会参与形成这种气味。一个重要来源是土臭素（geosmin），它与土壤中的某些微生物有关。不必记住所有化学细节，也能理解雨水能够释放环境中原本存在的气味。这个细节让场景更真实，也为复习时提供具体的记忆画面。"
+    },
+    {
+      "en": "Raindrops can lift tiny particles into the air, allowing our noses to detect substances that were close to the ground. When a drop hits a porous surface, tiny bubbles and droplets may form and carry material upward. The exact effect depends on conditions, so it is more complicated than saying rain itself has one smell. A useful story moves from an action to a consequence. Ask yourself what changed because of this moment.",
+      "zh": "雨滴能把极小的颗粒带入空气，让鼻子闻到原本贴近地面的物质。雨滴击中多孔表面时，可能形成极小的气泡和液滴，把物质带向上方。具体效果取决于环境，因此不能简单说雨水只有一种气味。有用的故事会从行动走向结果。问问自己，这一刻带来了什么变化。"
+    },
+    {
+      "en": "The scent is not identical everywhere because soil, plants, pollution, and recent weather vary from place to place. A rainy garden and a busy road contain different materials. The scent after a shower therefore reflects local conditions, not one identical recipe repeated in every city and every season. The example is informative, but it is not a rule for every place or every person. The surrounding conditions still matter.",
+      "zh": "这种气味并不是处处相同，因为不同地方的土壤、植物、污染情况和近期天气各不相同。雨后花园和繁忙道路包含的物质不同，因此降雨后的气味反映当地条件，并不是每个城市、每个季节都重复同一配方。这个例子能提供信息，却不是适用于任何人和地方的规则；周围条件同样重要。"
+    },
+    {
+      "en": "Smell is closely connected with personal memories, so a rainy street may remind someone of childhood or a familiar home. Someone who played outdoors after summer storms may feel happy when the smell returns. Another person may remember a difficult journey. The same physical stimulus can lead to different emotional responses. Try summarizing this point in one English sentence, focusing on what happened and why the speaker included it.",
+      "zh": "嗅觉与个人记忆联系紧密，因此雨后的街道可能让人想起童年或熟悉的家。小时候在夏日暴雨后玩耍的人，闻到气味可能感到快乐；另一个人则可能想到艰难旅程。同样的物理刺激可以引出不同的情绪。试着用一句英语概括这一点，重点说明发生了什么，以及讲话者为何提起。"
+    },
+    {
+      "en": "A safe observation exercise is to compare the smell after rain in a park and on a city street without touching unknown materials. You might write a few descriptive words after each shower and compare them later. This combines careful observation with vocabulary learning and shows how science often begins with ordinary curiosity. Pay attention to any unfamiliar expressions that describe decisions, causes, or feelings. They are often useful outside this story.",
+      "zh": "一个安全的观察练习是比较公园和城市街道雨后的气味，而不去触碰不认识的材料。你可以每次雨后写几个描述性词汇，日后拿来比较。这样既练习细致观察，也学习词汇，说明科学往往从普通的好奇心开始。留意描述决定、原因或感受的陌生表达，它们通常也能用于其他情境。"
+    },
+    {
+      "en": "A familiar everyday sensation becomes more interesting when curiosity encourages us to ask what is happening beneath it. The next time you smell rain on dry ground, pause for a moment and notice the setting. The scent is a reminder that tiny processes are happening around us even when we cannot see them. Keep one question in mind as the lesson ends: what is worth remembering, and how might it help in real life?",
+      "zh": "当好奇心促使我们追问现象背后的原因时，熟悉的日常感受也会变得更有趣。下次在干燥地面闻到雨后的味道，不妨稍作停留，注意周围环境。这种气味提醒我们，许多微小过程一直在身边发生，即使肉眼无法看见。结束时记住一个问题：什么值得记住，又如何帮助真实生活？"
+    },
+    {
+      "en": "You may notice that the easiest sentences are not always the most useful ones. Sometimes a slightly difficult phrase deserves extra attention because it describes something you often experience. Do not turn every unknown word into a long interruption. Mark it, continue listening, and decide later whether it is worth learning. After the final section, tell yourself the story in the same order, using only the words you remember. Then compare your version with the original. The differences are not proof of failure; they show you what to practice next. A few careful minutes can improve both comprehension and speaking confidence.",
+      "zh": "你可能发现，最容易的句子不一定最有用。有时一句稍难的表达值得反复听，因为它描述的是你常经历的事情。不要让每个生词都打断很久；先标记、继续听，之后再决定值不值得学。听完最后一段，按原来的顺序，用记得的词复述故事，再与原文比较。差异不是失败的证据，而是提示下一步该练什么。短短几分钟认真练习，就能同时提高理解和开口的信心。"
+    },
+    {
+      "en": "For a final speaking exercise, choose a detail that surprised you and explain it to an imaginary friend. Start with a simple sentence about the setting, add the detail, and finish by saying why you noticed it. You can then compare your version with the original audio. If you cannot remember a word, use a simpler one rather than stopping completely. Communicating a clear idea is more important than sounding impressive. Each attempt gives you another chance to connect vocabulary with meaning.",
+      "zh": "最后做一个口语练习：选择令你意外的细节，讲给想象中的朋友听。先说场景，再补充细节，最后解释为什么注意到它。之后可以和原音对照。不记得某个词时，用简单的词代替，不必完全停下。清楚传达意思比听起来高级更重要；每次尝试都能让词汇与意义联系得更紧密。"
+    },
+    {
+      "en": "Before moving to another lesson, replay the paragraph that took the most effort to understand. Listen once without reading, then once with the English text. Mark the words that connect ideas, such as because, although, while, and instead. These small words often explain the relationship between events. Finally, speak one new sentence using the same pattern. Your goal is not to memorize the whole passage, but to carry one useful piece of language into tomorrow's conversations.",
+      "zh": "进入下一课之前，重听最难理解的一段。先不看文字听一遍，再看英文听一遍。标出连接想法的词，例如 because、although、while 和 instead。这些小词常常说明事件之间的关系。最后套用同样的句型说一句新话。目标不是背完整篇，而是把一小块有用的语言带入明天的交流。"
+    }
+  ],
+  "vocab": [
+    [
+      "petrichor",
+      "雨后泥土气息",
+      "/ˈpetrɪkɔːr/"
+    ],
+    [
+      "earthy",
+      "泥土气息的",
+      "/ˈɝːθi/"
+    ],
+    [
+      "particle",
+      "微粒",
+      "/ˈpɑːrtɪkəl/"
+    ],
+    [
+      "scent",
+      "气味",
+      "/sent/"
+    ],
+    [
+      "context",
+      "语境",
+      "/ˈkɑːntekst/"
+    ],
+    [
+      "observe",
+      "观察",
+      "/əbˈzɝːv/"
+    ],
+    [
+      "notice",
+      "注意到",
+      "/ˈnoʊtɪs/"
+    ],
+    [
+      "describe",
+      "描述",
+      "/dɪˈskraɪb/"
+    ],
+    [
+      "practice",
+      "练习",
+      "/ˈpræktɪs/"
+    ],
+    [
+      "understand",
+      "理解",
+      "/ˌʌndərˈstænd/"
+    ]
+  ]
+}

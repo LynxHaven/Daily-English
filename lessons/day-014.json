@@ -1,0 +1,114 @@
+{
+  "day": 14,
+  "date": "2026-12-08",
+  "level": "B1",
+  "type": "Knowledge",
+  "title": "How Maps Change the Way We Think",
+  "intro": "A knowledge piece on map-making, scale, information selection, and geographical perspective.",
+  "segments": [
+    {
+      "en": "Two maps can show the same city while giving very different impressions of distance, importance, and movement. A road map may emphasize highways, while a tourist map shows museums and parks. Neither is necessarily wrong; they answer different questions by selecting different information. A first detail makes the situation easier to picture and gives you something concrete to remember.",
+      "zh": "两张地图可以描绘同一座城市，却给人完全不同的距离、重要性和行动印象。公路图可能突出高速公路，旅游图则标出博物馆和公园。两者不一定有错，只是通过选择不同信息来回答不同问题。第一个细节使情境更容易想象，也提供具体的记忆线索。"
+    },
+    {
+      "en": "A subway map usually simplifies real geography so passengers can follow lines and find stations more easily. On a real map, two stations may be separated by a large river bend. On a simplified network diagram, they might be placed close together so the route becomes easier to understand. Different people may notice different difficulties, depending on what they need.",
+      "zh": "地铁图通常简化真实地理位置，方便乘客顺着线路找到车站。在真实地图上，两座车站可能隔着河流的大弯道。在简化的线路图上，它们可能被放得很近，以便更容易理解路线。不同的人可能因需求不同而注意到不同困难。"
+    },
+    {
+      "en": "A walking map may focus on crossings, slopes, parks, and other details that matter to people on foot. A person using a wheelchair may care about lifts and accessible entrances more than the shortest distance. A pedestrian with luggage may prefer a longer, flatter route over a steep shortcut. A vivid detail creates a stronger memory than an isolated definition.",
+      "zh": "步行地图则可能突出路口、坡度、公园，以及步行者真正关心的其他细节。轮椅使用者可能比最短距离更关心电梯和无障碍入口。拖着行李的行人可能宁愿走较长、较平缓的路线，也不选陡峭近道。生动的细节比孤立的定义更容易留下记忆。"
+    },
+    {
+      "en": "Every mapmaker must choose what to include, what to remove, and how to represent a large place on a small surface. If every shop, tree, bench, and doorway appeared on a small map, it would quickly become impossible to read. Mapmaking is therefore an exercise in selecting information for a purpose. Follow the action and ask what consequence comes next.",
+      "zh": "制图者都必须决定哪些内容保留、哪些删除，以及怎样在小平面上表现广阔空间。如果小地图上画出每间商店、每棵树、每条长椅和每道门，很快就无法阅读。因此制图是为了特定目的筛选信息的过程。顺着行动发展，想想下一步会有什么结果。"
+    },
+    {
+      "en": "Scale changes meaning: a road that looks short on a country map may be a long journey for a person walking. A country map compresses many kilometers into a few centimeters. Checking the scale helps travelers avoid mistakes, especially when planning a trip on foot or by bicycle. One example is helpful, but the conditions surrounding it still matter.",
+      "zh": "比例尺会改变感受：在全国地图上看起来很短的路，对步行者可能是一段漫长旅程。国家地图把许多公里压缩到几厘米。查看比例尺能帮助旅行者避免错误，尤其在规划步行或骑行时。一个例子有帮助，但其周围条件同样重要。"
+    },
+    {
+      "en": "Digital maps can update quickly, but their recommended routes are not always ideal for every traveler or every situation. An application may suggest the fastest route according to current data, but it cannot always know your personal comfort, mobility, or preferences. Human judgment remains part of navigation. Describe the main point in your own simple English if you can.",
+      "zh": "电子地图更新很快，但推荐路线并不一定适合每位旅行者或所有情况。应用程序可以根据现有数据推荐最快路线，却未必知道你的舒适度、行动能力或偏好。人的判断仍然是导航的一部分。如果可以，试着用简单英语说出大意。"
+    },
+    {
+      "en": "Compare a transit map, a street map, and a satellite image of the same neighborhood to see different information. Look for differences in labels and shapes. The transit diagram highlights connections, the street map shows turns, and the satellite view reveals visible features of the ground. Think about how this expression might appear in your own life.",
+      "zh": "试着比较同一街区的公交图、街道图和卫星图，看看各自提供哪些不同信息。观察标签和形状的差异。公交线路图突出连接，街道图显示转弯，卫星视图则展示地面可见的特征。想想这样的表达会如何出现在自己的生活里。"
+    },
+    {
+      "en": "Learning to read maps means learning to ask what each map helps us see and what it may leave out. When you read a map, you are also reading someone's design choices. The next time a route surprises you, ask what information the map was created to emphasize. The important question is what you can take away from this experience.",
+      "zh": "学会读地图，也意味着学会问：这张地图让我们看见什么，又遗漏了什么。读地图时，你也在阅读某个人的设计选择。下次遇到令人意外的路线，不妨想想地图原本打算强调什么信息。重要的是这次经历能给你带来什么启发。"
+    },
+    {
+      "en": "Here is a final challenge that combines listening and thinking. Imagine meeting someone who has never heard of today's topic. How would you introduce it in thirty seconds? Start with one clear sentence, give one concrete example, and finish with one reason the topic matters. This structure works in casual conversations, meetings, and language practice. If you get stuck, pause and try again without criticizing yourself. A good explanation grows through revision. You can return to the same lesson tomorrow, listen at a slightly different speed, and find that familiar ideas suddenly sound clearer. That is the quiet benefit of thoughtful repetition.",
+      "zh": "最后做一个把听力和思考结合起来的小挑战：想象遇到一个从未听说过今天主题的人，你会如何用三十秒介绍？先用一句清楚的话说明，再举一个具体例子，最后说出它为什么重要。这个结构适合闲聊、会议和语言练习。如果卡住了，暂停后重新开始，不必责备自己。好解释靠修改逐渐形成。明天可以再听同一篇，换个语速，也许原本熟悉的想法会突然听得更清楚。"
+    },
+    {
+      "en": "When you review this lesson, pay attention to the words that show order or contrast. English often uses expressions such as first, later, however, instead, and finally to help listeners follow a story. Find two examples, repeat the whole sentences, and notice how the small words connect the larger ideas. Then try creating a similar sentence about something that happened in your own day. This turns new language into a practical tool rather than another item on a long vocabulary list.",
+      "zh": "复习这节课时，留意表示顺序或对比的词。英语常用 first、later、however、instead、finally 等表达，帮助听众跟上故事。找到两个例子，重复完整句子，注意小词如何连接更大的想法。然后试着用类似句式描述自己今天发生的事情。这样新语言就成了实用工具，而不是词汇表上的又一项。"
+    },
+    {
+      "en": "Here is a short exercise for after the listening ends. Without looking at the transcript, identify one problem, one decision, and one result. Speak about them in English, even if each answer is only a sentence. Next, turn on the text and notice which parts were missing from your explanation. Listen to those sentences again. Learning is not about remembering every word after one attempt. It is about building clearer understanding through several purposeful encounters with the same material.",
+      "zh": "听完后可以做个简短练习。不看文字，找出一个问题、一个决定和一个结果。用英语说出来，即使每个答案只有一句话也可以。然后打开文本，看看自己的解释漏掉了哪些部分，再听那些句子。学习不要求一次记住所有词，而是通过几次有目的的接触建立更清晰的理解。"
+    },
+    {
+      "en": "When you review this lesson, pay attention to the words that show order or contrast. English often uses expressions such as first, later, however, instead, and finally to help listeners follow a story. Find two examples, repeat the whole sentences, and notice how the small words connect the larger ideas. Then try creating a similar sentence about something that happened in your own day. This turns new language into a practical tool rather than another item on a long vocabulary list.",
+      "zh": "复习这节课时，留意表示顺序或对比的词。英语常用 first、later、however、instead、finally 等表达，帮助听众跟上故事。找到两个例子，重复完整句子，注意小词如何连接更大的想法。然后试着用类似句式描述自己今天发生的事情。这样新语言就成了实用工具，而不是词汇表上的又一项。"
+    },
+    {
+      "en": "Here is a short exercise for after the listening ends. Without looking at the transcript, identify one problem, one decision, and one result. Speak about them in English, even if each answer is only a sentence. Next, turn on the text and notice which parts were missing from your explanation. Listen to those sentences again. Learning is not about remembering every word after one attempt. It is about building clearer understanding through several purposeful encounters with the same material.",
+      "zh": "听完后可以做个简短练习。不看文字，找出一个问题、一个决定和一个结果。用英语说出来，即使每个答案只有一句话也可以。然后打开文本，看看自己的解释漏掉了哪些部分，再听那些句子。学习不要求一次记住所有词，而是通过几次有目的的接触建立更清晰的理解。"
+    }
+  ],
+  "vocab": [
+    [
+      "geography",
+      "地理",
+      "/dʒiˈɑːɡrəfi/"
+    ],
+    [
+      "scale",
+      "比例尺",
+      "/skeɪl/"
+    ],
+    [
+      "landmark",
+      "地标",
+      "/ˈlændmɑːrk/"
+    ],
+    [
+      "navigation",
+      "导航",
+      "/ˌnævɪˈɡeɪʃən/"
+    ],
+    [
+      "context",
+      "语境",
+      "/ˈkɑːntekst/"
+    ],
+    [
+      "observe",
+      "观察",
+      "/əbˈzɝːv/"
+    ],
+    [
+      "notice",
+      "注意到",
+      "/ˈnoʊtɪs/"
+    ],
+    [
+      "describe",
+      "描述",
+      "/dɪˈskraɪb/"
+    ],
+    [
+      "practice",
+      "练习",
+      "/ˈpræktɪs/"
+    ],
+    [
+      "understand",
+      "理解",
+      "/ˌʌndərˈstænd/"
+    ]
+  ]
+}

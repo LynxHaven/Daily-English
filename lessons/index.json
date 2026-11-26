@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-09-11T08:50:00.000Z",
+  "generated_at": "2026-11-26T18:00:00Z",
   "timezone": "Asia/Shanghai",
+  "unlock_policy": "Daily release at 00:00 Asia/Shanghai; only past and current release dates appear in the app.",
   "lessons": [
     {
       "day": 1,
@@ -21,6 +22,286 @@
       "intro": "An accessible article about why stories are easier to remember than isolated facts, and how you can use that idea to improve language learning.",
       "path": "lessons/day-002.json",
       "wordCount": 843
+    },
+    {
+      "day": 3,
+      "date": "2026-11-27",
+      "level": "B1",
+      "type": "Events · Fictional Scenario",
+      "title": "A City Library Opens Its Doors at Night",
+      "intro": "An original community-event story about a library trying an evening program and making learning accessible.",
+      "path": "lessons/day-003.json",
+      "wordCount": 853
+    },
+    {
+      "day": 4,
+      "date": "2026-11-28",
+      "level": "B1",
+      "type": "Knowledge",
+      "title": "How Your Brain Predicts What You Hear",
+      "intro": "A clear explanation of prediction in listening and why context helps us understand spoken English.",
+      "path": "lessons/day-004.json",
+      "wordCount": 848
+    },
+    {
+      "day": 5,
+      "date": "2026-11-29",
+      "level": "B1",
+      "type": "Daily",
+      "title": "The Five-Minute Conversation at a Café",
+      "intro": "A realistic everyday conversation about ordering coffee, asking questions, and making friendly small talk.",
+      "path": "lessons/day-005.json",
+      "wordCount": 833
+    },
+    {
+      "day": 6,
+      "date": "2026-11-30",
+      "level": "B1",
+      "type": "TED-style Talk",
+      "title": "Why Rest Is Part of Progress",
+      "intro": "An original reflective talk about recovery, concentration, and building sustainable habits.",
+      "path": "lessons/day-006.json",
+      "wordCount": 835
+    },
+    {
+      "day": 7,
+      "date": "2026-12-01",
+      "level": "B1",
+      "type": "Article",
+      "title": "The Hidden Value of Walking in a New Place",
+      "intro": "An original article on curiosity, observation, and how a simple walk can refresh perspective.",
+      "path": "lessons/day-007.json",
+      "wordCount": 829
+    },
+    {
+      "day": 8,
+      "date": "2026-12-02",
+      "level": "B1",
+      "type": "Events · Fictional Scenario",
+      "title": "A Neighborhood Repairs Things Together",
+      "intro": "A fictional local repair event about practical skills, sharing tools, and reducing waste.",
+      "path": "lessons/day-008.json",
+      "wordCount": 821
+    },
+    {
+      "day": 9,
+      "date": "2026-12-03",
+      "level": "B1",
+      "type": "Knowledge",
+      "title": "Why Rain Smells Different After a Dry Day",
+      "intro": "An accessible science lesson about the earthy smell after rainfall and how to observe the natural world.",
+      "path": "lessons/day-009.json",
+      "wordCount": 835
+    },
+    {
+      "day": 10,
+      "date": "2026-12-04",
+      "level": "B1",
+      "type": "Daily",
+      "title": "Making Plans When the Train Is Late",
+      "intro": "Everyday English for delays, contacting colleagues, changing plans, and offering alternatives.",
+      "path": "lessons/day-010.json",
+      "wordCount": 829
+    },
+    {
+      "day": 11,
+      "date": "2026-12-05",
+      "level": "B1",
+      "type": "TED-style Talk",
+      "title": "The Courage to Ask Better Questions",
+      "intro": "An original talk about curiosity, uncertainty, and the value of asking thoughtful questions.",
+      "path": "lessons/day-011.json",
+      "wordCount": 836
+    },
+    {
+      "day": 12,
+      "date": "2026-12-06",
+      "level": "B1",
+      "type": "Article",
+      "title": "The Quiet Economics of Second-Hand Things",
+      "intro": "An article about the real costs, benefits, and trade-offs of buying used goods.",
+      "path": "lessons/day-012.json",
+      "wordCount": 832
+    },
+    {
+      "day": 13,
+      "date": "2026-12-07",
+      "level": "B1",
+      "type": "Events · Fictional Scenario",
+      "title": "A Community Garden's Harvest Morning",
+      "intro": "A fictional neighborhood harvest gathering exploring shared responsibility, food, and community.",
+      "path": "lessons/day-013.json",
+      "wordCount": 825
+    },
+    {
+      "day": 14,
+      "date": "2026-12-08",
+      "level": "B1",
+      "type": "Knowledge",
+      "title": "How Maps Change the Way We Think",
+      "intro": "A knowledge piece on map-making, scale, information selection, and geographical perspective.",
+      "path": "lessons/day-014.json",
+      "wordCount": 896
+    },
+    {
+      "day": 15,
+      "date": "2026-12-09",
+      "level": "B1",
+      "type": "Daily",
+      "title": "An Unexpected Phone Call from a Friend",
+      "intro": "A daily-life story about reconnecting, arranging plans, and listening with attention.",
+      "path": "lessons/day-015.json",
+      "wordCount": 828
+    },
+    {
+      "day": 16,
+      "date": "2026-12-10",
+      "level": "B1",
+      "type": "TED-style Talk",
+      "title": "What Small Promises Teach Us",
+      "intro": "An original talk about trust, reliability, and promises we can realistically keep.",
+      "path": "lessons/day-016.json",
+      "wordCount": 821
+    },
+    {
+      "day": 17,
+      "date": "2026-12-11",
+      "level": "B1",
+      "type": "Article",
+      "title": "The Attention Cost of Too Many Choices",
+      "intro": "An article on decision fatigue, comparing options, and designing simpler routines.",
+      "path": "lessons/day-017.json",
+      "wordCount": 841
+    },
+    {
+      "day": 18,
+      "date": "2026-12-12",
+      "level": "B1",
+      "type": "Events · Fictional Scenario",
+      "title": "A School Organizes a No-Screen Afternoon",
+      "intro": "A fictional school event exploring creativity, technology habits, and practical limits.",
+      "path": "lessons/day-018.json",
+      "wordCount": 903
+    },
+    {
+      "day": 19,
+      "date": "2026-12-13",
+      "level": "B1",
+      "type": "Knowledge",
+      "title": "How Bees Find Their Way Home",
+      "intro": "A B1-level introduction to how bees use landmarks, sunlight, and communication.",
+      "path": "lessons/day-019.json",
+      "wordCount": 899
+    },
+    {
+      "day": 20,
+      "date": "2026-12-14",
+      "level": "B1",
+      "type": "Daily",
+      "title": "Returning a Lost Wallet",
+      "intro": "A practical story about lost property, asking for help, and handling personal information carefully.",
+      "path": "lessons/day-020.json",
+      "wordCount": 886
+    },
+    {
+      "day": 21,
+      "date": "2026-12-15",
+      "level": "B1",
+      "type": "TED-style Talk",
+      "title": "Learning to Start Before You Feel Ready",
+      "intro": "An encouraging original talk about preparation, experiments, and dealing with uncertainty.",
+      "path": "lessons/day-021.json",
+      "wordCount": 824
+    },
+    {
+      "day": 22,
+      "date": "2026-12-16",
+      "level": "B1",
+      "type": "Article",
+      "title": "Why Some Streets Feel Welcoming",
+      "intro": "An article about public space, walking comfort, lighting, and neighborhood design.",
+      "path": "lessons/day-022.json",
+      "wordCount": 833
+    },
+    {
+      "day": 23,
+      "date": "2026-12-17",
+      "level": "B1",
+      "type": "Events · Fictional Scenario",
+      "title": "An Evening of Stories at a Local Museum",
+      "intro": "An original fictional museum event about objects, memories, and community storytelling.",
+      "path": "lessons/day-023.json",
+      "wordCount": 837
+    },
+    {
+      "day": 24,
+      "date": "2026-12-18",
+      "level": "B1",
+      "type": "Knowledge",
+      "title": "Why We Remember Music",
+      "intro": "An accessible explanation of melody, repetition, association, and musical memory.",
+      "path": "lessons/day-024.json",
+      "wordCount": 851
+    },
+    {
+      "day": 25,
+      "date": "2026-12-19",
+      "level": "B1",
+      "type": "Daily",
+      "title": "The Unwritten Rules of a Shared Kitchen",
+      "intro": "Practical English for polite requests, shared spaces, and avoiding misunderstandings.",
+      "path": "lessons/day-025.json",
+      "wordCount": 825
+    },
+    {
+      "day": 26,
+      "date": "2026-12-20",
+      "level": "B1",
+      "type": "TED-style Talk",
+      "title": "Making Room for a Beginner's Mind",
+      "intro": "A reflective talk about expertise, curiosity, and the freedom to learn something new.",
+      "path": "lessons/day-026.json",
+      "wordCount": 829
+    },
+    {
+      "day": 27,
+      "date": "2026-12-21",
+      "level": "B1",
+      "type": "Article",
+      "title": "The Surprising Journey of a Cotton T-shirt",
+      "intro": "A simple supply-chain story about materials, manufacturing, transport, and responsible consumption.",
+      "path": "lessons/day-027.json",
+      "wordCount": 843
+    },
+    {
+      "day": 28,
+      "date": "2026-12-22",
+      "level": "B1",
+      "type": "Events · Fictional Scenario",
+      "title": "A Weekend Without Throwing Things Away",
+      "intro": "A fictional community weekend about sorting household items, exchanging goods, and repairing what can be saved.",
+      "path": "lessons/day-028.json",
+      "wordCount": 822
+    },
+    {
+      "day": 29,
+      "date": "2026-12-23",
+      "level": "B1",
+      "type": "Knowledge",
+      "title": "What Happens When We Sleep",
+      "intro": "A general science explainer about sleep cycles, routines, memory, and individual differences.",
+      "path": "lessons/day-029.json",
+      "wordCount": 820
+    },
+    {
+      "day": 30,
+      "date": "2026-12-24",
+      "level": "B1",
+      "type": "Daily",
+      "title": "A Letter to Your Future Self",
+      "intro": "A gentle final lesson about writing, reflecting on progress, and choosing realistic hopes.",
+      "path": "lessons/day-030.json",
+      "wordCount": 835
     }
   ]
 }
